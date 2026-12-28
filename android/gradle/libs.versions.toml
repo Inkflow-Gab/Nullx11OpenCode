@@ -29,7 +29,7 @@ firebaseBom = "34.16.0"
 firebaseCrashlyticsPlugin = "3.0.8"
 googleServicesPlugin = "4.5.0"
 camera = "1.4.2"
-zxing = "3.5.4"
+zxing = "3.6.0"
 paparazzi = "2.0.0-alpha05.1"
 
 [libraries]
